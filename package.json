@@ -1,0 +1,8 @@
+{
+  "name": "module-federation-learning",
+  "private": true,
+  "scripts": {
+    "dev:host": "npm run dev --prefix host",
+    "dev:remote": "npm run dev --prefix remote"
+  }
+}
